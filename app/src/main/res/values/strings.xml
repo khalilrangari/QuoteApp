@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">QuoteApp</string>
+    <string name="lbl_Explore"> Explore </string>
+    <string name="lbl_awesomeQuotes"> Awesome Quotes From Our Community </string>
+    <string name="lbl_latestQuotes"> Latest Quotes </string>
+    <string name="lbl_categories"> Categories </string>
+    <string name="lbl_trendingQuotes"> Trending Quotes </string>
+    <string name="lbl_viewMore"> View More </string>
+    <string name="lbl_quoteMsg1">Never forget those that helped before you even had to ask </string>
+    <string name="lbl_author">ig-glossy-minds </string>
+</resources>
